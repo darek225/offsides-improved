@@ -6,6 +6,10 @@ An improved Android client for [Sidechat](https://sidechat.lol) / YikYak, forked
 
 Upstream Offsides was deprecated in favor of the upcoming official YikYak Android app, and it shipped with real bugs: DMs silently stopped sending after the first message, posts and replies could vanish without any error, and anonymous mode leaked usernames. Offsides+ fixes those, wires up API features the original never used, and reskins the app to look like the current YikYak app.
 
+## Project status
+
+**December 2026:** Offsides+ is actively maintained. The current release is [v1.3.2](https://github.com/darek225/offsides-improved/releases/tag/v1.3.2) (November 2026), which added an SMS fallback login route. No new features are in flight right now; fixes, maintenance, and release signing continue as needed. Bug reports are welcome as GitHub issues.
+
 <img src="docs/screenshots/feed-preview.png" width="420" alt="Offsides+ feed with YikYak-style dark cards and teal vote buttons">
 
 ## What Offsides+ fixes and adds
